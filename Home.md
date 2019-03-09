@@ -43,3 +43,14 @@ Welcome to the 252823-STIW3054-A182-A1 wiki!
 # UML Class Diagram
 
 ![uml diagram](https://user-images.githubusercontent.com/47626271/54070537-03f17d00-429c-11e9-910b-c888094183ba.PNG)
+
+# References
+[Reference 1](https://github.com/STIW3054-A182/Assignments/blob/master/carroll2005.pdf)
+
+[Reference 2](http://www.fredosaurus.com/notes-java/flow/methods/50static-methods.html)
+
+[Reference 3](https://www.w3schools.com/java/java_class_methods.asp)
+
+[Reference 4](https://www.javatpoint.com/java-constructor)
+
+[Reference 5](https://www.learnjavaonline.org/en/Functions)
