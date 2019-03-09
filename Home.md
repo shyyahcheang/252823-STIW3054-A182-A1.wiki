@@ -4,34 +4,42 @@ Welcome to the 252823-STIW3054-A182-A1 wiki!
 
 # Output
 1. Actors
-![](file:///C:/Users/user/Desktop/output%20actor.PNG)
+
+![output actor](https://user-images.githubusercontent.com/47626271/54070476-71e97480-429b-11e9-9a15-66f14f9a2af4.PNG)
 
 2. Weighting Use Cases
-![](file:///C:/Users/user/Desktop/output%20use%20case.PNG)
+
+![output use case](https://user-images.githubusercontent.com/47626271/54070488-904f7000-429b-11e9-9b89-0e64747cb89f.PNG)
 
 3. Weighting Technical Factors
-![](file:///C:/Users/user/Desktop/output%20technical.PNG)
+
+![output technical](https://user-images.githubusercontent.com/47626271/54070497-aa894e00-429b-11e9-9bfe-aba6117b6103.PNG)
 
 4. Weighting Experience Factors
-![](file:///C:/Users/user/Desktop/output%20experience.PNG)
+
+![output experience](https://user-images.githubusercontent.com/47626271/54070499-aceba800-429b-11e9-8379-a3da54ab0b45.PNG)
 
 5. Calculating Man-hours from UCP
-![](file:///C:/Users/user/Desktop/output%20man%20hours.PNG)
+
+![output man hours](https://user-images.githubusercontent.com/47626271/54070501-aeb56b80-429b-11e9-99b0-f2d2625760ba.PNG)
 
 6. Adjusting Man-hours for Risk
-![](file:///C:/Users/user/Desktop/output%20adjusted%20man%20hours.PNG)
+
+![output adjusted man hours](https://user-images.githubusercontent.com/47626271/54070508-c68cef80-429b-11e9-8a0c-156e4a98d289.PNG)
 
 7. Estimating for Reports
-![](file:///C:/Users/user/Desktop/output%20report.PNG)
 
+![output report](https://user-images.githubusercontent.com/47626271/54070509-c856b300-429b-11e9-9584-01f8573c65dd.PNG)
 
 # Example of error
-![](file:///C:/Users/user/Desktop/actor.PNG)
 
-![](file:///C:/Users/user/Desktop/use%20case.PNG)
+![actor](https://user-images.githubusercontent.com/47626271/54070518-e1f7fa80-429b-11e9-9d55-69a2a6f517d6.PNG)
 
-![](file:///C:/Users/user/Desktop/technicalFactor.PNG)
+![use case](https://user-images.githubusercontent.com/47626271/54070520-e3c1be00-429b-11e9-96ca-49d6a68318bc.PNG)
+
+![technicalFactor](https://user-images.githubusercontent.com/47626271/54070521-e58b8180-429b-11e9-86b9-9f8a21af6d35.PNG)
 
 
 # UML Class Diagram
-![](file:///C:/Users/user/Desktop/uml%20diagram.PNG)
+
+![uml diagram](https://user-images.githubusercontent.com/47626271/54070537-03f17d00-429c-11e9-910b-c888094183ba.PNG)
